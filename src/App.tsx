@@ -103,8 +103,13 @@ const DEFAULT_CONFIG: LandingConfig = {
   seoKeywords: ''
 };
 
-const ALI_DEFAULT_SEO_TITLE = '알리 직구 사이트 해외직구 베스트 상품 모음 특가 할인 정보';
-const ALI_DEFAULT_SEO_DESC = '알리익스프레스 직구 방법부터 인기 상품 추천, 할인 정보까지 한눈에 확인하세요. 해외직구 초보도 쉽게 이용 가능한 쇼핑 가이드 제공.';
+const ALI_DEFAULT_SEO_TITLE = '알리.com ㅣ 알리익스프레스 직구 베스트 상품 추천 특가 할인 정보';
+const ALI_DEFAULT_SEO_DESC = '알리익스프레스 직구 방법부터 인기 상품 추천, 할인 정보까지 한눈에 확인하세요. 알리.com에서 해외직구 초보도 쉽게 쇼핑 가이드를 만나보세요.';
+const ALI_DEFAULT_SEO_KEYWORDS = '알리익스프레스, 알리, 직구, 해외직구, 알리할인코드, 알리특가, 알리쿠폰';
+
+const KR1688_DEFAULT_SEO_TITLE = '일육팔팔.com ㅣ 1688 중국 도매 사이트 상품 소싱 구매대행 전문';
+const KR1688_DEFAULT_SEO_DESC = '중국 1688(일육팔팔) 도매 상품 소싱부터 구매대행, 위탁판매까지! 국내 핫딜과 최저가 쇼핑 정보를 일육팔팔.com에서 확인하세요.';
+const KR1688_DEFAULT_SEO_KEYWORDS = '1688, 일육팔팔, 중국도매, 구매대행, 위탁판매, 소싱, 최저가쇼핑';
 
 // --- Components ---
 
@@ -168,9 +173,9 @@ const SEO = ({ title, description, keywords, siteName }: { title?: string, descr
   
   // Site specific defaults
   const defaultSiteName = siteName || (isAli ? '알리.com' : (isVitamin ? '비타민.kr' : '일육팔팔.com'));
-  const defaultTitle = isAli ? ALI_DEFAULT_SEO_TITLE : (isVitamin ? '가성비 영양제 추천 비타민.kr' : '일육팔팔.com 최저가 쇼핑 정보');
-  const defaultDesc = isAli ? ALI_DEFAULT_SEO_DESC : (isVitamin ? '비타민부터 유산균까지, 꼭 필요한 영양제 가성비 있게 선택하는 법!' : '중국 도매 상품부터 국내 핫딜까지 최저가 쇼핑 정보를 만나보세요.');
-  const defaultKeywords = isAli ? '알리익스프레스, 직구, 해외직구, 알리할인코드, 특가' : (isVitamin ? '비타민, 영양제, 멀티비타민, 유산균, 가성비영양제' : '1688, 중국도매, 일육팔팔, 구매대행, 최저가쇼핑');
+  const defaultTitle = isAli ? ALI_DEFAULT_SEO_TITLE : (isVitamin ? '가성비 영양제 추천 비타민.kr' : KR1688_DEFAULT_SEO_TITLE);
+  const defaultDesc = isAli ? ALI_DEFAULT_SEO_DESC : (isVitamin ? '비타민부터 유산균까지, 꼭 필요한 영양제 가성비 있게 선택하는 법!' : KR1688_DEFAULT_SEO_DESC);
+  const defaultKeywords = isAli ? ALI_DEFAULT_SEO_KEYWORDS : (isVitamin ? '비타민, 영양제, 멀티비타민, 유산균, 가성비영양제' : KR1688_DEFAULT_SEO_KEYWORDS);
 
   let fullTitle = title ? (title.includes(defaultSiteName) ? title : `${title} | ${defaultSiteName}`) : defaultTitle;
   

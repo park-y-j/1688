@@ -219,12 +219,18 @@ router.get("/proxy-image", async (req, res) => {
   }
 });
 
+app.use("/api", router);
 app.use("/", router);
 
 // Catch-all for 404s
 app.use((req, res) => {
-  console.log(`[API 404] Path: ${req.path}`);
-  res.status(404).json({ error: "API route not found", path: req.path });
+  console.log(`[API 404] Path: ${req.path}, Method: ${req.method}`);
+  res.status(404).json({ 
+    error: "API route not found", 
+    path: req.path,
+    method: req.method,
+    tip: "If you see this on Netlify, please check if the path includes /api prefix twice or if it is missing."
+  });
 });
 
 export const handler = serverless(app);
