@@ -12,6 +12,8 @@ export type Guide = {
   dek: string;
   category: string;
   readMin: number;
+  /** 상품명일 때만. 글 제목을 1688 검색어로 쓰지 않는다. */
+  query?: string;
   sections: GuideSection[];
 };
 
@@ -234,6 +236,7 @@ export const guides: Guide[] = [
     dek: "실내복·잠옷처럼 반복 구매가 있는 아동 의류는 원단과 사이즈표가 가격보다 먼저입니다.",
     category: "육아",
     readMin: 5,
+    query: "아동 라운지웨어",
     sections: [
       {
         heading: "가격보다 먼저 볼 세 가지",
@@ -592,6 +595,7 @@ export const guides: Guide[] = [
     dek: "의류와 달리 전기용품은 전압, 플러그, 배터리, 판매 목적의 인증이 가격보다 먼저입니다.",
     category: "가전",
     readMin: 7,
+    query: "선풍기",
     sections: [
       {
         heading: "꽂힌다고 같은 제품이 아니다",

@@ -86,13 +86,15 @@ function GuidePage() {
       </article>
 
       <div className="mt-10 flex flex-col gap-3 sm:flex-row">
-        <Link
-          to="/search"
-          search={{ q: guide.title }}
-          className="inline-flex min-h-14 items-center justify-center rounded-2xl bg-accent px-5 font-bold text-on-accent"
-        >
-          이 주제로 1688 검색
-        </Link>
+        {guide.query ? (
+          <Link
+            to="/search"
+            search={{ q: guide.query }}
+            className="inline-flex min-h-14 items-center justify-center rounded-2xl bg-accent px-5 font-bold text-on-accent"
+          >
+            {guide.query} 1688 검색
+          </Link>
+        ) : null}
         <Link
           to="/inquiry"
           search={{ q: guide.category }}
