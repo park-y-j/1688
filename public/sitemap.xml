@@ -2,56 +2,20 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://xn--3r5bng313aa.com/</loc>
-    <lastmod>2026-04-15</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>1.0</priority>
   </url>
   <url>
-    <loc>https://xn--3r5bng313aa.com/category/electronics</loc>
-    <lastmod>2026-04-15</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
+    <loc>https://xn--3r5bng313aa.com/guides/fx-cost</loc>
   </url>
   <url>
-    <loc>https://xn--3r5bng313aa.com/category/health</loc>
-    <lastmod>2026-04-15</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
+    <loc>https://xn--3r5bng313aa.com/inquiry</loc>
   </url>
   <url>
-    <loc>https://xn--3r5bng313aa.com/category/crazy-fashion</loc>
-    <lastmod>2026-04-15</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
+    <loc>https://xn--3r5bng313aa.com/about</loc>
   </url>
   <url>
-    <loc>https://xn--3r5bng313aa.com/category/fresh-food</loc>
-    <lastmod>2026-04-15</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
+    <loc>https://xn--3r5bng313aa.com/privacy</loc>
   </url>
   <url>
-    <loc>https://xn--3r5bng313aa.com/category/kitchen</loc>
-    <lastmod>2026-04-15</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://xn--3r5bng313aa.com/category/iherb</loc>
-    <lastmod>2026-04-15</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://xn--3r5bng313aa.com/category/aliexpress</loc>
-    <lastmod>2026-04-15</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://xn--3r5bng313aa.com/category/us-amazon</loc>
-    <lastmod>2026-04-15</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
+    <loc>https://xn--3r5bng313aa.com/cost</loc>
   </url>
 </urlset>
