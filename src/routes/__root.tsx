@@ -9,7 +9,7 @@ export const Route = createRootRoute({
     meta: [
       { charSet: "utf-8" },
       { name: "viewport", content: "width=device-width, initial-scale=1" },
-      { title: "일육팔팔 | 1688 상품 검색과 소싱 가이드" },
+      { title: "일육팔팔.com | 1688 상품 검색과 소싱 가이드" },
       {
         name: "description",
         content:
