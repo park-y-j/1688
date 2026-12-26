@@ -95,6 +95,15 @@ function Home() {
             <div className="mt-6">
               <SearchForm />
             </div>
+            <a
+              href="https://www.1688.com/"
+              target="_blank"
+              rel="noreferrer"
+              className="mt-3 inline-flex min-h-11 items-center gap-2 rounded-2xl border border-ink bg-surface px-4 text-sm font-bold text-ink"
+            >
+              1688 바로가기
+              <ArrowRight className="size-4" aria-hidden="true" />
+            </a>
             <p className="mt-4 text-xs font-bold text-muted">인기 검색어</p>
             <div className="mt-2 flex flex-wrap gap-2">
               {popularQueries.map((query) => (
