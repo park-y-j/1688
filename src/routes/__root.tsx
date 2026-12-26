@@ -13,7 +13,7 @@ export const Route = createRootRoute({
       {
         name: "description",
         content:
-          "1688에서 같은 상품을 더 낮은 도매가로 찾는 시작 페이지. 검색은 1688로 연결되고, 소싱·구매대행·가격 비교 가이드를 함께 봅니다.",
+          "중국 도매사이트(1688) 기반 상품 소싱, 구매대행, 위탁판매 전문.",
       },
       { name: "theme-color", content: "#1c1916" },
     ],
